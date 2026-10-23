@@ -1,0 +1,28 @@
+﻿# Dependencies and generated files
+BACKEND/node_modules/
+BACKEND/target/
+BACKEND/apache-maven-3.9.16-bin/
+BACKEND/.vscode/
+BACKEND/backend.log
+
+# Private and local database files
+BACKEND/.data/
+*.sqlite
+*.sqlite-*
+*.sqlite.backup
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+BACKEND/src/main/resources/application.properties
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+database.sql
+
+# Local backups and shortcuts
+*.backup
+*.lnk
